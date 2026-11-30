@@ -162,7 +162,7 @@ Provas e seminários
 -   [Comandos Básicos SQL](https://rawcdn.githack.com/pedroallmeiida/introducao_banco_dados/main/aulas/comandos_basicos_SQL.html)
 -   [Comandos cálculos e funções SQL](https://rawcdn.githack.com/pedroallmeiida/introducao_banco_dados/main/aulas/comandos_funcoes_usuais.html)
 -   [Comandos Agregação no SQL](https://rawcdn.githack.com/pedroallmeiida/introducao_banco_dados/main/aulas/comandos_agregacao.html)
--   [Comandos JOINs no SQL](https://rawcdn.githack.com/pedroallmeiida/introducao_banco_dados/main/aulas/comandos_join_tabelas.html)
+-   [Comandos JOINs no SQL](https://rawcdn.githack.com/pedroallmeiida/introducao_banco_dados/main/aulas/comandos_joins.html)
 -   [Comandos CASE WHEN no SQL](https://rawcdn.githack.com/pedroallmeiida/introducao_banco_dados/main/aulas/comandos_case_when.html)
 -   [Comandos sub consultas no SQL](https://rawcdn.githack.com/pedroallmeiida/introducao_banco_dados/main/aulas/comandos_subconsultas.html)
 -   [Comandos CTEs no SQL](https://rawcdn.githack.com/pedroallmeiida/introducao_banco_dados/main/aulas/comandos_CTES.html)
