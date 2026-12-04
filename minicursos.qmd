@@ -19,3 +19,14 @@ A II Semana de Educação, Ciência e Tecnologia do CCT (SECT-CCT) foi realizada
 ### Prática no R
 
 -   [Integração com R](https://rawcdn.githack.com/pedroallmeiida/minicursos/main/minicurso_cct/integracao_sqlite_no_r.R)
+
+
+
+## WANDA 2026
+
+ O WANDA 2026, foi realizado no Campus I da Universidade Estadual da Paraíba (UEPB), com atividades distribuídas entre Complexo de Laboratórios Multiusuário (Labmulti) e Centro de Ciências e Tecnologia (CCT). [Link do evento](https://www.wanda.tec.br/).
+
+### Slide da Apresentação
+
+-   [Engenharia de Dados com Databricks e PySpark](https://rawcdn.githack.com/pedroallmeiida/minicurso_databricks_wanda/main/1_minicurso_databricks_pyspark.html)
+
