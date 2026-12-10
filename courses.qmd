@@ -71,7 +71,7 @@ Introdução à análise de algoritmos. Tipos Abstratos de Dados. Estruturas de 
 -   [Notação Big O](https://rawcdn.githack.com/pedroallmeiida/logica_algoritmos_programacao/main/aulas/7_Notacao_BigO.html)
 -   [Estruturas de dados lineares](https://rawcdn.githack.com/pedroallmeiida/logica_algoritmos_programacao/main/aulas/6_estruturas_dados_lineares.html)
 -   [Algoritmos de Busca Linear](https://rawcdn.githack.com/pedroallmeiida/logica_algoritmos_programacao/main/aulas/8.0_algoritmos_busca_linear.html)
-
+-   [Algoritmos de Busca Binária](https://rawcdn.githack.com/pedroallmeiida/logica_algoritmos_programacao/main/aulas/8.1_algoritmos_busca_binaria.html)
 
 
 ### Ferramentas
@@ -170,6 +170,9 @@ Provas e seminários
 -   [Comandos sub consultas no SQL](https://rawcdn.githack.com/pedroallmeiida/introducao_banco_dados/main/aulas/comandos_subconsultas.html)
 -   [Comandos CTEs no SQL](https://rawcdn.githack.com/pedroallmeiida/introducao_banco_dados/main/aulas/comandos_CTES.html)
 -   [Comandos Operação de Janelas](https://rawcdn.githack.com/pedroallmeiida/introducao_banco_dados/main/aulas/comandos_windowns_functions.html)
+
+
+
 
 ### Ferramentas
 
